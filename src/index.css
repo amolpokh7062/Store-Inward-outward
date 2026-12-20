@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: Cambria, Georgia, serif;
+    background-color: #0a0c10;
+    color: #f1f5f9;
+  }
+  input, select, textarea, button, table, th, td, label {
+    font-family: Cambria, Georgia, serif;
+  }
+}
+
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

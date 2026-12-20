@@ -1,0 +1,6 @@
+{
+  "name": "Store Inward & Outward Management System",
+  "description": "Manufacturing store inventory management system for Raw Materials, BOP, and Consumables with QR code tracking, GRN, inward, outward, returns, department stock, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
